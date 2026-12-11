@@ -4,6 +4,8 @@ description: |
   This engine uses llama.cpp with the Vulkan backend for
   generic GPU acceleration.
 
+experimental: true
+
 vendor: Canonical Ltd
 
 devices:
